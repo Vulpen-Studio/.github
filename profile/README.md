@@ -2,10 +2,12 @@
 
 <p align="center"><b>First we built the engine. Now we're building the worlds that run on it.</b></p>
 
-<a href="https://github.com/Vulpen-Studio/Vulpen-GPU"><picture>
+<a href="https://github.com/Vulpen-Studio/Vulpen-GPU">
+<picture>
   <source srcset="https://raw.githubusercontent.com/Vulpen-Studio/.github/main/profile/vulpen-gpu.avif" type="image/avif" />
   <img src="https://raw.githubusercontent.com/Vulpen-Studio/.github/main/profile/vulpen-gpu.png" alt="Vulpen's ide: a node's C++ beside the project's graph and the mirror cubes it ray traces" width="100%" />
-</picture></a>
+</picture>
+</a>
 
 <p align="center"><sub>The code, the graph and the picture they make, all changed while it runs.</sub></p>
 
