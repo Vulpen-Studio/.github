@@ -13,8 +13,12 @@
 
 ## Open now
 
-- **[Vulpen-GPU](https://github.com/Vulpen-Studio/Vulpen-GPU)**: a Vulkan engine for real-time visuals and GPU compute. Write C++ and GLSL, wire them as a graph, change them while they run. Linux and Windows, Apache 2.0.
+- **[Vulpen-GPU](https://github.com/Vulpen-Studio/Vulpen-GPU)**: a Vulkan engine for real-time visuals and GPU compute. Write C++ and GLSL, wire them as a graph, change them while they run. Linux and Windows, Apache 2.0. [Latest release](https://github.com/Vulpen-Studio/Vulpen-GPU/releases/latest).
 - **[Turtle-OS](https://github.com/Vulpen-Studio/Turtle-OS)**: a picture slideshow for children to learn by, built on Vulpen.
+
+## Upstream
+
+Vulpen's shaders are compiled with [glslang](https://github.com/KhronosGroup/glslang), the Khronos Group's reference GLSL compiler. We report what we find while building on it and contribute the fixes: [our pull requests](https://github.com/KhronosGroup/glslang/pulls?q=is%3Apr+author%3ACorrelateVisuals).
 
 ## In the workshop
 
@@ -31,3 +35,4 @@ Two games are taking shape on Vulpen. We're not showing much yet, on purpose.
 - **Follow** Vulpen Studio to be the first to see them.
 - **Watch → Custom → Releases** on [Vulpen-GPU](https://github.com/Vulpen-Studio/Vulpen-GPU) to hear about every new version.
 - **Star** what you'd like to see more of.
+- **Tell us** what you made, or what got in your way, in [Discussions](https://github.com/Vulpen-Studio/Vulpen-GPU/discussions).
