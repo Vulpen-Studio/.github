@@ -5,7 +5,7 @@
 <a href="https://github.com/Vulpen-Studio/Vulpen-GPU">
 <picture>
   <source srcset="https://raw.githubusercontent.com/Vulpen-Studio/.github/main/profile/vulpen-gpu.avif" type="image/avif" />
-  <img src="https://raw.githubusercontent.com/Vulpen-Studio/.github/main/profile/vulpen-gpu.png" alt="Vulpen's ide: a node's C++ beside the project's graph and the mirror cubes it ray traces" width="100%" />
+  <img src="https://raw.githubusercontent.com/Vulpen-Studio/.github/main/profile/vulpen-gpu.png" alt="Vulpen's ide: the GLSL of a light beside the project's graph and what it ray traces: one light over dark water, mirrored in the waves and in the cubes afloat around it" width="100%" />
 </picture>
 </a>
 
